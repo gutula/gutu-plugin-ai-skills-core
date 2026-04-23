@@ -54,6 +54,11 @@ Defines the governed skill registry, packaging model, and skill-to-runtime contr
 | Field | Value |
 | --- | --- |
 | Depends On | `auth-core`, `org-tenant-core`, `role-policy-core`, `audit-core`, `runtime-bridge-core` |
+| Recommended Plugins | None |
+| Capability Enhancing | None |
+| Integration Only | None |
+| Suggested Packs | None |
+| Standalone Supported | Yes |
 | Requested Capabilities | `ui.register.admin`, `api.rest.mount`, `data.write.ai` |
 | Provides Capabilities | `ai.skills`, `ai.skill-assignments`, `ai.agent-profiles` |
 | Owns Data | `ai.skills`, `ai.skill-versions`, `ai.skill-assignments`, `ai.agent-profiles` |
