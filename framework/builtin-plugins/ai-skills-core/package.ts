@@ -5,6 +5,12 @@ export default definePackage({
   kind: "plugin",
   version: "0.1.0",
   displayName: "AI Skills Core",
+  defaultCategory: {
+    id: "ai_automation",
+    label: "AI & Automation",
+    subcategoryId: "skills_profiles",
+    subcategoryLabel: "Skills & Profiles"
+  },
   description: "Typed governed skills, skill assignments, and agent profile publishing for the governed AI platform.",
   extends: [],
   dependsOn: [

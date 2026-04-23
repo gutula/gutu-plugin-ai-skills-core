@@ -1,3 +1,37 @@
-# Agent Context
+# AI Skills Core Agent Context
 
-AI Skills Core is the governed registry for typed skills, assignments, and reusable agent hiring profiles. It gives Company Builder and AI Core a shared vocabulary for skills without moving ownership into operating-model packs.
+## Mission
+
+Defines the governed skill registry, packaging model, and skill-to-runtime contracts that higher-level AI systems consume.
+
+## Code map
+
+- Package root: `framework/builtin-plugins/ai-skills-core`
+- Service layer: `framework/builtin-plugins/ai-skills-core/src/services/main.service.ts`
+- Action layer: `framework/builtin-plugins/ai-skills-core/src/actions/default.action.ts`
+- Resource layer: `framework/builtin-plugins/ai-skills-core/src/resources/main.resource.ts`
+- UI layer: `framework/builtin-plugins/ai-skills-core/src/ui`
+
+## Safe assumptions
+
+- Use `ai-skills-core` as the stable plugin identifier and `@plugins/ai-skills-core` as the package import name.
+- Treat declared actions and resources as the public integration surface before reaching into services.
+- Prefer explicit command, event, job, and workflow orchestration over undocumented side effects.
+
+## Forbidden claims
+
+- Do not document generic WordPress-style hooks unless they are explicitly exported.
+- Do not promise live external connectors, distributed worker infrastructure, or portal/admin surfaces that are not present in the code.
+- Do not claim a higher maturity tier than `Hardened` without adding the missing verification and operational depth first.
+
+## Verification
+
+- `bun run build`
+- `bun run typecheck`
+- `bun run lint`
+- `bun run test`
+- `bun run test:contracts`
+- `bun run test:integration`
+- `bun run test:migrations`
+- `bun run test:unit`
+- `bun run docs:check`
